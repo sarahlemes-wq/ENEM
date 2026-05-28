@@ -1,0 +1,203 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#d71920;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo img{
+    height:60px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 8%;
+    background:white;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    color:#d71920;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:1.1rem;
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.hero-image img{
+    width:500px;
+    border-radius:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#d71920;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#b51218;
+}
+
+.beneficios{
+    padding:70px 8%;
+    text-align:center;
+}
+
+.beneficios h2{
+    color:#d71920;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:80px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#004a99;
+    margin-bottom:10px;
+}
+
+.motivos{
+    background:white;
+    padding:70px 8%;
+    text-align:center;
+}
+
+.motivos h2{
+    color:#d71920;
+    margin-bottom:20px;
+}
+
+.motivos img{
+    width:70%;
+    max-width:700px;
+    border-radius:15px;
+    margin:20px 0;
+}
+
+.motivos p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.cta{
+    background: #d71920;
+    color:white;
+    text-align:center;
+    padding:80px 8%;
+}
+
+#btn-inscricao {
+    background: #222
+}
+
+#btn-inscricao:hover {
+    background: #333
+}
+
+.cta h2{
+    font-size:2.2rem;
+    margin-bottom:20px;
+}
+
+.cta p{
+    margin-bottom:30px;
+    font-size:1.1rem;
+}
+
+.btn-grande{
+    display:inline-block;
+    background:#d71920;
+    color:white;
+    padding:18px 40px;
+    border-radius:10px;
+    text-decoration:none;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.btn-grande:hover{
+    background:#b51218;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+(max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text{
+        width:100%;
+        margin-bottom:30px;
+    }
+
+    .hero-image img{
+        width:100%;
+        max-width:500px;
+    }
+}
